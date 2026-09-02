@@ -190,6 +190,6 @@ For issues and questions:
 
 ---
 
-**Author**: [Your Name]  
+**Author**: kartikey  
 **Last Updated**: February 2026  
 **Repository**: https://github.com/nommnanony/sandhook
